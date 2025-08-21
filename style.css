@@ -1,0 +1,88 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Body Background - Pastel gradient */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #fbc2eb, #a6c1ee); /* pastel pink → pastel blue */
+}
+
+/* Login Box */
+.login-container {
+  background: #fff; /* clean white card */
+  color: #444;
+  padding: 30px;
+  border-radius: 20px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(166, 193, 238, 0.5); /* soft pastel shadow */
+}
+
+/* Heading */
+.login-container h1 {
+  margin-bottom: 20px;
+  color: #a774d5; /* pastel purple */
+  font-size: 28px;
+}
+
+/* Input Groups */
+.input-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: #a774d5; /* pastel purple for labels */
+  font-weight: 500;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #fbc2eb; /* pastel pink border */
+  border-radius: 10px;
+  outline: none;
+  background: #fdfdfd;
+  color: #444;
+  transition: 0.3s;
+}
+
+.input-group input:focus {
+  border-color: #a6c1ee; /* pastel blue highlight */
+  background: #f9f9ff;
+}
+
+/* Button */
+.btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+  color: #fff;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(251, 194, 235, 0.6);
+}
+
+/* Message */
+#message {
+  margin-top: 15px;
+  font-size: 14px;
+}
